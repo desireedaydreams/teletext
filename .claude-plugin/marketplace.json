@@ -1,0 +1,13 @@
+{
+  "name": "teletext",
+  "owner": {
+    "name": "desireedaydreams"
+  },
+  "plugins": [
+    {
+      "name": "teletext",
+      "source": "./"
+    }
+  ],
+  "description": "Teletext: a dark teletext theme for Claude Code"
+}
