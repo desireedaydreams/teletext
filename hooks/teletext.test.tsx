@@ -61,7 +61,7 @@ test('a header line with day and time sits above the message box', async ($, on)
   } as never)
 
   expect(await ui.find({ type: 'Text', text: /^ \d\d:34 $/ })).toBeDefined()
-  expect(await ui.find({ type: 'Text', text: '\u275A\u275A' })).toBeDefined()
+  expect(await ui.find({ type: 'Text', text: '\u25B6\uFE0E' })).toBeDefined()
   expect(await ui.find({ type: 'Text', text: /^Do 03\.12\.$/ })).toBeDefined()
   await ui.unmount()
 })
@@ -93,7 +93,7 @@ test('the folder, duration, changes and status show', async ($, on) => {
   } as never)
 
   expect(await ui.find({ type: 'Text', text: ' THEMES 001 ' })).toBeDefined()
-  expect(await ui.find({ type: 'Text', text: '\u25B6\uFE0E' })).toBeDefined()
+  expect(await ui.find({ type: 'Text', text: '\u275A\u275A' })).toBeDefined()
   expect(await ui.find({ type: 'Text', text: '1H 25M' })).toBeDefined()
   expect(await ui.find({ type: 'Text', text: 'KONTEXT 42%' })).toBeDefined()
   expect(await ui.find({ type: 'Text', text: '2 DATEIEN' })).toBeDefined()

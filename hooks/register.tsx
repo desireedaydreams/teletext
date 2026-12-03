@@ -292,11 +292,11 @@ export const register: Register = on => {
           {shown !== null && <Text mono color="#FF4A3D">{`-${shown.removed}`}</Text>}
         </Box>
         <Box flexDirection="row" gap="sm">
-          {/* Play in red while Claude works, pause in green when it is your turn */}
+          {/* Red pause while Claude works, green play when it is your turn to write */}
           {working ? (
-            <Text mono color="#FF2A1F">{'\u25B6\uFE0E'}</Text>
+            <Text mono color="#FF2A1F">{'\u275A\u275A'}</Text>
           ) : (
-            <Text mono color="#2BE82B">{'\u275A\u275A'}</Text>
+            <Text mono color="#2BE82B">{'\u25B6\uFE0E'}</Text>
           )}
           <Text mono color={WHITE}>{dayOf(now)}</Text>
           <Text mono color={BLACK} backgroundColor={YELLOW}>{` ${time} `}</Text>

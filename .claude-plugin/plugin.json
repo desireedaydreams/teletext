@@ -1,6 +1,6 @@
 {
   "name": "teletext",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "A dark teletext theme for the desktop app: black screen, broadcast colors, a page counter with clock and a page-search loader",
   "author": {
     "name": "desireedaydreams"
